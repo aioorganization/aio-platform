@@ -7,7 +7,7 @@ test.describe("home page", () => {
     await page.goto("/en");
     await expect(page.getByRole("heading", { level: 1 })).toContainText("Supporting Communities.");
     const hero = page.getByRole("region", { name: /Supporting Communities./ });
-    await expect(hero.getByRole("img", { name: /sharing a warm meal/ })).toBeVisible();
+    await expect(hero.getByRole("img", { name: /prepares medical equipment/ })).toBeVisible();
     await expect(hero.getByRole("link", { name: /Volunteer/ })).toHaveAttribute(
       "href",
       "/en/volunteer",

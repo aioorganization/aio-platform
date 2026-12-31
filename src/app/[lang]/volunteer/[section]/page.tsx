@@ -42,11 +42,11 @@ export default async function Page(props: Props) {
           id === "seniors" || id === "home-care"
             ? "/images/companionship.webp"
             : id === "register" || id === "organizations"
-              ? "/images/packing-day.webp"
+              ? "/images/medical-packing.webp"
               : id === "students"
                 ? "/images/orientation.webp"
                 : id === "assistance"
-                  ? "/images/delivery.webp"
+                  ? "/images/infant-care.webp"
                   : undefined
         }
         title={title}

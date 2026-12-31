@@ -7,16 +7,16 @@ export const campaign = {
       lines: ["Supporting", "Communities.", "Delivering Hope."],
       description:
         "From Canada to Afghanistan, we connect families with essential healthcare, food and humanitarian support.",
-      image: "/images/outreach.webp",
-      alt: "A volunteer in a blue AIO vest sharing a warm meal.",
+      image: "/images/medical-dispatch.webp",
+      alt: "An AIO volunteer prepares medical equipment for shipping.",
       href: "/donate",
     },
     {
       lines: ["A full table.", "A brighter", "tomorrow."],
       description:
         "Help families facing displacement and hunger put nourishing food on the table, starting with local staples.",
-      image: "/images/pantry.webp",
-      alt: "Groceries for a household food box.",
+      image: "/images/hamper.webp",
+      alt: "A hamper with canned goods, rice and lentils.",
       href: "/our-work#kids-food",
     },
     {
@@ -40,14 +40,14 @@ export const campaign = {
     },
     {
       title: "Food Aid",
-      image: "/images/harvest.webp",
+      image: "/images/hamper.webp",
       href: "/our-work#food-aid",
       description:
         "Bring flour, rice, lentils and other staples to families facing hunger or displacement.",
     },
     {
       title: "Kids Essential Food Aid",
-      image: "/images/pantry.webp",
+      image: "/images/aid-delivery.webp",
       href: "/our-work#kids-food",
       description:
         "Help parents put age-appropriate, nutritious food on the table for their children.",
@@ -67,7 +67,7 @@ export const campaign = {
     },
     {
       title: "Hamilton Volunteer Bank",
-      image: "/images/delivery.webp",
+      image: "/images/medical-packing.webp",
       href: "/volunteer",
       description: "Help neighbours in Hamilton with errands, companionship and food drives.",
     },

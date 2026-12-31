@@ -54,7 +54,7 @@ export const sections = Object.keys(paths) as SectionKey[];
 export const interests = [
   "Senior assistance and companionship",
   "Grocery shopping and delivery",
-  "Food bank support",
+  "Packing food hampers",
   "Food distribution and outreach",
   "Community events",
   "Newcomer and family support",
