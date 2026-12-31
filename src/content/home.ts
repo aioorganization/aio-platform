@@ -1,4 +1,4 @@
-import hero from "../../public/images/harvest.webp";
+import hero from "../../public/images/medical-dispatch.webp";
 import type { Home } from "./types";
 
 /**
@@ -8,7 +8,7 @@ export const home: Home = {
   hero: {
     title: "Healthcare for the people who need it most, in Afghanistan.",
     lead: "A non-profit based in Hamilton, Ontario, sourcing medical supplies for hospitals and clinics in Afghanistan.",
-    image: { src: hero, alt: "A volunteer in a blue AIO vest selecting fresh vegetables." },
+    image: { src: hero, alt: "An AIO volunteer prepares medical equipment for shipping." },
     imageFocus: "50% 50%",
     backdrop: hero,
   },

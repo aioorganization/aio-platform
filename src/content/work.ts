@@ -1,7 +1,7 @@
-import foodBox from "../../public/images/pantry.webp";
+import delivery from "../../public/images/aid-delivery.webp";
 import programHealthcareSupport from "../../public/images/equipment.webp";
 import programHumanitarianAssistance from "../../public/images/response.webp";
-import programFoodAid from "../../public/images/packing-day.webp";
+import programFoodAid from "../../public/images/hamper.webp";
 import programMedicalEducation from "../../public/images/medical-training.webp";
 import type { Work } from "./types";
 
@@ -137,13 +137,13 @@ export const work: Work = {
         "AIO plans to help households facing hunger, displacement and emergencies. Depending on assessment and availability, packages may include flour, rice, oil, lentils, beans, chickpeas and salt. Contents and delivery dates are confirmed locally.",
       image: {
         src: programFoodAid,
-        alt: "Volunteers sort groceries at a long table.",
+        alt: "A hamper with canned goods, rice and lentils.",
       },
       // TODO(foundation): what a package contains, who receives one and how, once it is set.
     },
     {
       slug: "kids-food",
-      image: { src: foodBox, alt: "Groceries for a household food box." },
+      image: { src: delivery, alt: "Volunteers load a van with boxes of supplies." },
       icon: "family",
       title: "Kids Essential Food Aid",
       summary: "Planned food support for households with children.",

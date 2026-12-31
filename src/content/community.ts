@@ -30,7 +30,7 @@ export const plan = {
 };
 export const pathways = {
   volunteer: {
-    photo: "/images/delivery.webp",
+    photo: "/images/aid-delivery.webp",
     heading: "Choose how to help",
     body: "Tell us what you enjoy doing and when you’re available. AIO will discuss suitable roles, orientation and any screening before you start.",
     note: "Protect people’s privacy, ask before taking photos and report concerns to the coordinator. Youth roles require age-appropriate supervision. Clinical roles require credential review.",
@@ -95,7 +95,7 @@ export const pathways = {
     ],
   },
   contact: {
-    photo: "/images/delivery.webp",
+    photo: "/images/aid-delivery.webp",
     heading: "Contact the team",
     body: "Use this form for general questions or to request a private conversation. For feedback or safeguarding concerns, ask for a safe way to speak to a coordinator.",
     note: "For updates, choose the newsletter option to request registration. To stop updates, choose unsubscribe.",

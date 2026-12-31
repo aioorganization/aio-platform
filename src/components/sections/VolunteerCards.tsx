@@ -7,10 +7,10 @@ import { VolunteerIcon } from "./VolunteerIcon";
 import { VolunteerShelf } from "./VolunteerShelf";
 
 const catalogue = {
-  register: [1, "harvest"],
-  opportunities: [1, "outreach"],
-  assistance: [2, "supplies"],
-  organizations: [2, "delivery"],
+  register: [1, "medical-dispatch"],
+  opportunities: [1, "medical-packing"],
+  assistance: [2, "infant-care"],
+  organizations: [2, "aid-delivery"],
   students: [1, "medical-training"],
   seniors: [1, "companionship"],
   "home-care": [2, "health-home"],

@@ -15,7 +15,7 @@ export const pages: SitePages = {
   },
   impact: {
     intro: {
-      photo: "/images/delivery.webp",
+      photo: "/images/aid-delivery.webp",
       eyebrow: "Our Impact",
       title: "2027 Annual Project Plan",
       lead: "These are proposed milestones for January to December 2027. Timing depends on funding, partners, capacity and approvals.",
@@ -23,7 +23,7 @@ export const pages: SitePages = {
   },
   volunteer: {
     intro: {
-      photo: "/images/packing-day.webp",
+      photo: "/images/medical-packing.webp",
       eyebrow: "Volunteer",
       title: "Hamilton Volunteer Bank",
       lead: "Connecting Volunteers. Supporting Communities. Making a Difference.",
@@ -40,7 +40,7 @@ export const pages: SitePages = {
 
   about: {
     intro: {
-      photo: "/images/harvest.webp",
+      photo: "/images/medical-dispatch.webp",
       eyebrow: "About us",
       title: "Who we are",
       lead: "An independent non-profit humanitarian initiative established in 2020 and based in Hamilton, Ontario, with a primary focus on Afghanistan.",
@@ -221,7 +221,7 @@ export const pages: SitePages = {
 
   getInvolved: {
     intro: {
-      photo: "/images/packing-day.webp",
+      photo: "/images/medical-packing.webp",
       eyebrow: "Get involved",
       title: "There's a place for you in this work",
       lead: "Donate supplies, fund medicines, volunteer or partner with us. Every role helps get medical care to people who need it.",
@@ -286,7 +286,7 @@ export const pages: SitePages = {
 
   donate: {
     intro: {
-      photo: "/images/pantry.webp",
+      photo: "/images/infant-care.webp",
       eyebrow: "Donate",
       title: "Make a donation",
       lead: "Choose a program and a gift amount in Canadian dollars. You can also offer equipment or discuss a dedicated gift with our team.",

@@ -35,12 +35,12 @@ export const journey = {
     {
       title: "Source and assess",
       text: "We seek donated and purchased supplies and check them for safety.",
-      photo: "/images/supplies.webp",
+      photo: "/images/medical-packing.webp",
     },
     {
       title: "Deliver and record",
       text: "After approval, AIO plans to arrange transport, document receipt and ask the clinic for feedback.",
-      photo: "/images/response.webp",
+      photo: "/images/aid-delivery.webp",
     },
   ],
 };
